@@ -62,7 +62,13 @@ def run_batch_audit(
         scoring_engine.score_transaction(ev, rule_engine.evaluate(ev))
         for ev in evidence_list
     ]
-    return pd.DataFrame([a.model_dump() for a in audit_results])
+    df = pd.DataFrame([a.model_dump() for a in audit_results])
+    df["requires_investigation"] = df["requires_investigation"].astype(bool)
+    df["risk_score"] = pd.to_numeric(df["risk_score"], errors="coerce").fillna(0).astype(int)
+    df["total_amount"] = pd.to_numeric(df["total_amount"], errors="coerce").fillna(0.0).astype(float)
+    df["litres"] = pd.to_numeric(df["litres"], errors="coerce").fillna(0.0).astype(float)
+    df["estimated_exposure"] = pd.to_numeric(df["estimated_exposure"], errors="coerce").fillna(0.0).astype(float)
+    return df
 
 
 def main():

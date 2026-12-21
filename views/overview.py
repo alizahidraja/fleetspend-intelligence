@@ -51,7 +51,7 @@ def render_overview(audit_df: pd.DataFrame, vehicles_df: pd.DataFrame) -> None:
 
     total_spend = audit_df["total_amount"].sum()
     total_txns = len(audit_df)
-    flagged_txns = audit_df[audit_df["requires_investigation"]]
+    flagged_txns = audit_df.loc[audit_df["requires_investigation"].astype(bool)]
     flagged_count = len(flagged_txns)
     questionable_exposure = audit_df["estimated_exposure"].sum()
     critical_count = len(audit_df[audit_df["risk_category"] == "Critical"])
@@ -108,7 +108,12 @@ def render_overview(audit_df: pd.DataFrame, vehicles_df: pd.DataFrame) -> None:
 
     with preview_col:
         st.markdown("#### Top Priority Exceptions Requiring Investigation")
-        high_risk_preview = audit_df[audit_df["requires_investigation"]].sort_values("risk_score", ascending=False).head(5)
+        flagged_mask = audit_df["requires_investigation"].astype(bool)
+        high_risk_subset = audit_df.loc[flagged_mask]
+        if not high_risk_subset.empty:
+            high_risk_preview = high_risk_subset.sort_values(by="risk_score", ascending=False).head(5)
+        else:
+            high_risk_preview = audit_df.sort_values(by="risk_score", ascending=False).head(5)
 
         display_df = high_risk_preview[
             ["transaction_id", "vehicle_id", "station_name", "litres", "total_amount", "risk_score", "primary_anomaly"]

@@ -70,7 +70,7 @@ def plot_spend_and_exposure_trend(audit_df: pd.DataFrame) -> go.Figure:
 
 def plot_anomaly_distribution(audit_df: pd.DataFrame) -> go.Figure:
     """Horizontal bar chart of primary anomaly exceptions."""
-    anomalies = audit_df[audit_df["requires_investigation"]]
+    anomalies = audit_df.loc[audit_df["requires_investigation"].astype(bool)]
     counts = anomalies["primary_anomaly"].value_counts().reset_index()
     counts.columns = ["Anomaly Type", "Count"]
 
