@@ -1,0 +1,1201 @@
+transaction_id,is_anomaly,ground_truth_anomaly_type,ground_truth_notes
+TXN-8008,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8005,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8002,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8006,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8001,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8003,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8004,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8007,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8016,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8035,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8029,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8033,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8030,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8038,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8014,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8037,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8012,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8024,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8025,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8036,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8027,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8039,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8011,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8044,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8042,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8018,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8022,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8041,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8054,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8022 within 30 minutes of prior purchase TXN-8041.
+TXN-8028,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8026,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8015,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8023,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8020,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8013,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8021,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Texaco Barking Commercial at purchase time.
+TXN-8040,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8083,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8024 within 30 minutes of prior purchase TXN-8013.
+TXN-8031,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP South Mimms M25 J23 at purchase time.
+TXN-8032,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8019,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8017,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8043,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8010,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8034,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8009,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8045,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8076,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8085,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8067,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8058,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8049,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8059,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8084,True,Over-Capacity Fill,Recorded purchase of 243.84L exceeds vehicle nominal tank capacity of 200.0L by >20%.
+TXN-8047,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8052,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8063,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8079,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8053,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8077,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8062,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8060,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8082,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8081,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Texaco Stratford High St at purchase time.
+TXN-8074,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8055,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8078,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8048,True,Over-Capacity Fill,Recorded purchase of 106.75L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8071,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8066,True,Over-Capacity Fill,Recorded purchase of 280.97L exceeds vehicle nominal tank capacity of 200.0L by >20%.
+TXN-8046,True,Over-Capacity Fill,Recorded purchase of 113.85L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8069,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8070,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8050,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8075,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8056,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8072,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8057,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8061,True,Tank-Level Discrepancy,"Invoice billed for 148.41L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8068,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8064,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8080,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8051,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8073,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8065,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8086,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8095,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8087,True,Tank-Level Discrepancy,"Invoice billed for 201.66L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8096,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8097,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8121,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8302,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8022 within 30 minutes of prior purchase TXN-8121.
+TXN-8098,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8113,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8116,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8120,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8181,True,Card Sharing,Card CARD-8026 swiped at Shell Thurrock Services M25 only 12 minutes after swipe at previous station (impossible travel velocity >140 km/h).
+TXN-8112,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell London Gateway Port at purchase time.
+TXN-8114,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8107,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8111,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8100,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8092,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8105,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8091,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8108,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8122,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8115,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8118,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8104,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8101,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8224,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8019 within 30 minutes of prior purchase TXN-8104.
+TXN-8088,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8099,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8106,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8119,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8094,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8089,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8090,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8102,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8103,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8117,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8093,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8110,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8109,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8138,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8133,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8147,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8151,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8047 within 30 minutes of prior purchase TXN-8133.
+TXN-8156,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8162,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8129,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8139,True,Tank-Level Discrepancy,"Invoice billed for 68.53L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8126,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8143,True,Over-Capacity Fill,Recorded purchase of 102.42L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8153,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Greenwich Peninsula at purchase time.
+TXN-8130,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8144,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8145,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8128,True,Tank-Level Discrepancy,"Invoice billed for 242.83L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8154,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8149,True,Card Sharing,Card CARD-8060 assigned to vehicle VH-160 (LO21 DXM) presented on vehicle VH-114.
+TXN-8150,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8161,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8160,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8132,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Esso Croydon Purley Way at purchase time.
+TXN-8134,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8152,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8159,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8137,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8141,True,Tank-Level Discrepancy,"Invoice billed for 213.4L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8136,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8127,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8124,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8146,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8157,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8148,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8158,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Connect Wandsworth at purchase time.
+TXN-8135,True,Over-Capacity Fill,Recorded purchase of 84.5L exceeds vehicle nominal tank capacity of 70.0L by >20%.
+TXN-8142,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8155,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8123,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8125,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8140,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8131,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8177,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8196,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8189,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8167,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8186,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8191,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8185,True,Tank-Level Discrepancy,"Invoice billed for 56.97L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8170,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8195,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8197,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8182,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8166,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8176,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8163,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8193,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8180,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8190,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8187,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8194,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8178,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8188,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8169,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8173,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8192,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8171,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8164,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8198,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8172,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8168,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8183,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8174,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8184,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8165,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8179,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8175,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8208,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8207,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8242,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP South Mimms M25 J23 at purchase time.
+TXN-8223,True,Over-Capacity Fill,Recorded purchase of 90.35L exceeds vehicle nominal tank capacity of 65.0L by >20%.
+TXN-8226,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8211,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8204,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8244,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8212,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8228,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8235,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8237,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8206,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8793,True,Card Sharing,Card CARD-8002 swiped at Shell Greenwich Peninsula only 12 minutes after swipe at previous station (impossible travel velocity >140 km/h).
+TXN-8245,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8222,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8225,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8236,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8199,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8229,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8231,True,Over-Capacity Fill,Recorded purchase of 109.92L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8210,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8241,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8218,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8214,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8239,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8233,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8202,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8243,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8200,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8209,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8230,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8925,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8024 within 30 minutes of prior purchase TXN-8209.
+TXN-8232,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Connect Wandsworth at purchase time.
+TXN-8205,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8219,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8213,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8217,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8234,True,Over-Capacity Fill,Recorded purchase of 112.4L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8203,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8227,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8247,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8216,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8238,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8215,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8246,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8220,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8221,True,Tank-Level Discrepancy,"Invoice billed for 67.81L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8201,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8240,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8266,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8291,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8273,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8267,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8262,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8275,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8264,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8290,True,Card Sharing,Card CARD-8009 assigned to vehicle VH-109 (SL23 URK) presented on vehicle VH-123.
+TXN-8288,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8256,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8281,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8287,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8690,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8008 within 30 minutes of prior purchase TXN-8287.
+TXN-8270,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8254,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8276,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8272,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8255,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8252,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8279,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8251,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8265,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8277,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8257,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8248,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8558,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8033 within 30 minutes of prior purchase TXN-8265.
+TXN-8912,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8033 within 30 minutes of prior purchase TXN-8558.
+TXN-8278,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8283,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8282,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8280,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8260,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8286,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8250,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8271,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8249,True,Over-Capacity Fill,Recorded purchase of 92.8L exceeds vehicle nominal tank capacity of 70.0L by >20%.
+TXN-8261,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8289,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8253,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8263,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8284,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8258,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8268,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8269,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8274,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8285,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8259,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8323,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8304,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8312,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8298,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8324,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8307,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Esso Heathrow Airport North at purchase time.
+TXN-8320,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8316,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8329,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8292,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8296,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8308,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8300,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8305,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Rotherhithe Tunnel Approach at purchase time.
+TXN-8325,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8311,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8331,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8315,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8301,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8309,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8297,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8471,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8035 within 30 minutes of prior purchase TXN-8309.
+TXN-8318,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8295,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8327,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8294,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8313,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8480,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8054 within 30 minutes of prior purchase TXN-8294.
+TXN-8319,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8306,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8317,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8326,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8299,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8328,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8310,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8332,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8293,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8334,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8303,True,Tank-Level Discrepancy,"Invoice billed for 219.61L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8333,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8330,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8314,True,Over-Capacity Fill,Recorded purchase of 96.6L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8321,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8335,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8322,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8363,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8358,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8348,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8366,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8345,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8367,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8350,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8340,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8346,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8362,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8353,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8351,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8361,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8341,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8359,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8370,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8349,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8357,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8355,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8352,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8343,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8365,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8360,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8368,True,Tank-Level Discrepancy,"Invoice billed for 131.97L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8344,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8339,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8336,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8342,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8549,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8059 within 30 minutes of prior purchase TXN-8336.
+TXN-8866,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8006 within 30 minutes of prior purchase TXN-8342.
+TXN-8337,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8354,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8369,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8347,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8338,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8364,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8356,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8371,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8395,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Purfleet M25 Dartford at purchase time.
+TXN-8391,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8408,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8386,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8388,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Greenwich Peninsula at purchase time.
+TXN-8392,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8382,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8405,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8390,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8404,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8397,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8401,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8376,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8396,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP South Mimms M25 J23 at purchase time.
+TXN-8377,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8381,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8394,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8375,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8373,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8792,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8011 within 30 minutes of prior purchase TXN-8375.
+TXN-8385,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8400,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8380,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8374,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8407,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8379,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Connect Wandsworth at purchase time.
+TXN-8383,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8387,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8403,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8399,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8398,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8406,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8393,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8402,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8372,True,Card Sharing,Card CARD-8055 assigned to vehicle VH-155 (EA22 KKK) presented on vehicle VH-109.
+TXN-8378,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8384,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8389,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8426,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8411,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8428,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8413,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8410,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8423,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8444,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8438,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8415,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8440,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8420,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8416,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8432,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8419,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8421,True,Tank-Level Discrepancy,"Invoice billed for 155.94L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8443,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8418,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8427,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8441,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8430,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8431,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8429,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8417,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8412,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8434,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8436,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8425,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8422,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8414,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8424,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8437,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8435,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8409,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8439,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8442,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8433,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8458,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8453,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8468,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8450,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8476,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8447,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8479,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8484,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8461,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8459,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8463,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8485,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8449,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8472,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8460,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8445,True,Tank-Level Discrepancy,"Invoice billed for 48.51L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8474,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8482,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8487,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9176,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8059 within 30 minutes of prior purchase TXN-8474.
+TXN-8451,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8462,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8486,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8456,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8469,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8452,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8481,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8483,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8470,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8454,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8465,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8466,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8448,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8820,True,Card Sharing,Card CARD-8031 swiped at BP South Mimms M25 J23 only 12 minutes after swipe at previous station (impossible travel velocity >140 km/h).
+TXN-8478,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8464,True,Over-Capacity Fill,Recorded purchase of 668.85L exceeds vehicle nominal tank capacity of 500.0L by >20%.
+TXN-8475,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8455,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8446,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8467,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8473,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8488,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8457,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8477,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8523,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8490,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8514,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8506,True,Tank-Level Discrepancy,"Invoice billed for 50.72L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8530,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8520,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8513,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8500,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8533,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8535,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8531,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8524,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8516,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8493,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8501,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8518,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8529,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8528,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8532,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8504,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8527,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8502,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8534,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8510,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8515,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8495,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8522,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8525,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8511,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8499,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8503,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8521,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8508,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8507,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8505,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8519,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8498,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8492,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8494,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8489,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8526,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8491,True,Tank-Level Discrepancy,"Invoice billed for 63.09L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8497,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8509,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8512,True,Tank-Level Discrepancy,"Invoice billed for 50.31L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8517,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8496,True,Over-Capacity Fill,Recorded purchase of 82.53L exceeds vehicle nominal tank capacity of 65.0L by >20%.
+TXN-8579,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8541,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8575,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8566,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8580,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8556,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8576,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8539,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8548,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Beaconsfield M40 J2 at purchase time.
+TXN-8542,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8559,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8578,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8540,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8573,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8543,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8568,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8577,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8544,True,Over-Capacity Fill,Recorded purchase of 85.66L exceeds vehicle nominal tank capacity of 65.0L by >20%.
+TXN-9145,True,Card Sharing,Card CARD-8001 swiped at Texaco Barking Commercial only 12 minutes after swipe at previous station (impossible travel velocity >140 km/h).
+TXN-8560,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8574,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8537,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8553,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8562,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8546,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8550,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8570,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8555,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8581,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8561,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8572,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8571,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8565,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8538,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8563,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8551,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8547,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8554,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8545,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8582,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell London Gateway Port at purchase time.
+TXN-8552,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8536,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8557,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Rotherhithe Tunnel Approach at purchase time.
+TXN-8564,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8567,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8569,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8589,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8619,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8587,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8626,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8621,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8604,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Purfleet M25 Dartford at purchase time.
+TXN-8583,True,Tank-Level Discrepancy,"Invoice billed for 56.89L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8612,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8592,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8602,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8585,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8588,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8618,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8608,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8599,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8627,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8598,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8614,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8628,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8625,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8629,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8596,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8590,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8617,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8609,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8601,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8630,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8584,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8595,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8586,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8613,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8605,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8597,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8616,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8672,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8018 within 30 minutes of prior purchase TXN-8616.
+TXN-8603,True,Over-Capacity Fill,Recorded purchase of 198.24L exceeds vehicle nominal tank capacity of 150.0L by >20%.
+TXN-8615,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Esso Wembley Stadium Way at purchase time.
+TXN-8607,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8600,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8623,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8610,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8624,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8594,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8611,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Texaco Stratford High St at purchase time.
+TXN-8593,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8620,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8606,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8591,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8622,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8633,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8665,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8639,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8660,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8664,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8653,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8655,True,Tank-Level Discrepancy,"Invoice billed for 47.85L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8648,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8662,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8646,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8651,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8644,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8663,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8647,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8649,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8637,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8632,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8640,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8661,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8658,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8666,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8642,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8636,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8631,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8659,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8654,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8656,True,Tank-Level Discrepancy,"Invoice billed for 55.4L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8657,True,Tank-Level Discrepancy,"Invoice billed for 53.46L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8667,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8652,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Connect Park Royal A40 at purchase time.
+TXN-8650,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8643,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8645,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8635,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8638,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8634,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8641,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8703,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8704,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8674,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8696,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8681,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8671,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8685,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8686,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8678,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8670,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8680,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8698,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8697,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8699,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8691,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8700,True,Tank-Level Discrepancy,"Invoice billed for 55.27L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8693,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8689,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8688,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8682,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8705,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8694,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8702,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8684,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8675,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8673,True,Card Sharing,Card CARD-8021 assigned to vehicle VH-121 (LT23 YUJ) presented on vehicle VH-135.
+TXN-8676,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8692,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8677,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8687,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8701,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8683,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8695,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8668,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8679,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8669,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Purfleet M25 Dartford at purchase time.
+TXN-8710,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8712,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8727,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8723,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8733,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8709,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8720,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8713,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8724,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8717,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8725,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8729,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8726,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8716,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8732,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8707,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8714,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8731,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8706,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8711,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8734,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8715,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8708,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8721,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8728,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8722,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8719,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8718,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8730,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8765,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8775,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8757,True,Card Sharing,Card CARD-8004 assigned to vehicle VH-104 (BN73 CNZ) presented on vehicle VH-118.
+TXN-8768,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8764,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8756,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8736,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8762,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8750,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8754,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8759,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8763,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8735,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8745,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8752,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8755,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8741,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8766,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8771,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8751,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8743,True,Over-Capacity Fill,Recorded purchase of 99.7L exceeds vehicle nominal tank capacity of 70.0L by >20%.
+TXN-8742,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8739,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8744,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8767,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8748,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8746,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8758,True,Tank-Level Discrepancy,"Invoice billed for 69.38L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8749,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8774,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8737,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8772,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8760,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8761,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8753,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8770,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8769,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8740,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8738,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Cobham M25 Services at purchase time.
+TXN-8747,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8773,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8776,True,Tank-Level Discrepancy,"Invoice billed for 419.11L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8801,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8778,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8783,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8803,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8777,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8812,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8805,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8799,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8811,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8808,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8781,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8791,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8795,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8785,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8809,True,Tank-Level Discrepancy,"Invoice billed for 56.41L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8802,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8790,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8786,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8804,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8798,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8779,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8782,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8788,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8796,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8810,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8903,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8046 within 30 minutes of prior purchase TXN-8788.
+TXN-8807,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8787,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Thurrock Services M25 at purchase time.
+TXN-8780,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8789,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8806,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8784,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8794,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8800,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8797,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8829,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8818,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8824,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Texaco Barking Commercial at purchase time.
+TXN-8813,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8815,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8836,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8823,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8819,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9132,True,Duplicate Transaction,Successive duplicate transaction on fuel card CARD-8008 within 30 minutes of prior purchase TXN-8836.
+TXN-8833,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8816,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8830,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Greenwich Peninsula at purchase time.
+TXN-8817,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8814,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8826,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8832,True,Card Sharing,Card CARD-8033 assigned to vehicle VH-133 (LK23 FSR) presented on vehicle VH-147.
+TXN-8822,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8835,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8825,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8834,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8828,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8827,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8821,True,Ghost Refuelling,HERO DEMO SCENARIO: 82L diesel billed at BP Wandsworth while vehicle telemetry confirms physical location 18.4 km away in Dagenham industrial estate with 0L tank level increase.
+TXN-8831,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8853,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8847,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8844,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8863,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8854,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8840,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8843,True,Over-Capacity Fill,Recorded purchase of 113.4L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8858,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8865,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8856,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8851,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8837,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8845,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8838,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8860,True,Card Sharing,Card CARD-8044 assigned to vehicle VH-144 (BN72 RPN) presented on vehicle VH-158.
+TXN-8857,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8842,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8846,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8849,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8855,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8861,True,Over-Capacity Fill,Recorded purchase of 285.92L exceeds vehicle nominal tank capacity of 200.0L by >20%.
+TXN-8841,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8839,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8859,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8862,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8848,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8852,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8864,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8850,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8882,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Thurrock Services M25 at purchase time.
+TXN-8888,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8889,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8896,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8901,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8881,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8908,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8876,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8872,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8916,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8880,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8884,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8867,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8914,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8873,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8906,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8874,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8909,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8887,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8868,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8891,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8915,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8877,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8898,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8879,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8878,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8875,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8902,True,Card Sharing,Card CARD-8013 assigned to vehicle VH-113 (LK22 WWG) presented on vehicle VH-127.
+TXN-8900,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8871,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8870,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8917,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8883,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8904,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8869,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8911,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8890,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8897,True,Over-Capacity Fill,Recorded purchase of 99.05L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8907,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8893,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8894,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8886,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8905,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Texaco Barking Commercial at purchase time.
+TXN-8913,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8899,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8892,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8910,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8895,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8885,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8918,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8933,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8947,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8940,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8943,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8921,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8937,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8927,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8948,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8944,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8935,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8942,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8928,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8945,True,Tank-Level Discrepancy,"Invoice billed for 54.35L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8923,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8922,True,Tank-Level Discrepancy,"Invoice billed for 53.23L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8951,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Esso Heathrow Airport North at purchase time.
+TXN-8920,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8929,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8939,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8926,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8932,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8930,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8931,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8936,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8949,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8924,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8919,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8946,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8950,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8941,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8934,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-8938,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8990,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8959,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8991,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8987,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8983,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8960,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8963,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8974,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8956,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8989,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Greenwich Peninsula at purchase time.
+TXN-8992,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Shell Thurrock Services M25 at purchase time.
+TXN-8964,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8981,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8980,True,Over-Capacity Fill,Recorded purchase of 110.44L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-8985,True,Tank-Level Discrepancy,"Invoice billed for 52.82L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8968,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8993,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8986,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8967,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8954,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8962,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8982,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8975,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8971,True,Tank-Level Discrepancy,"Invoice billed for 399.97L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-8977,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8952,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8961,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8984,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8957,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8966,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8979,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8972,True,Over-Capacity Fill,Recorded purchase of 99.46L exceeds vehicle nominal tank capacity of 70.0L by >20%.
+TXN-8988,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8969,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8970,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8976,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8953,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8973,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8955,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8965,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8958,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from Esso Romford Gallows Corner A12 at purchase time.
+TXN-8978,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8994,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8997,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9013,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9025,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9001,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9009,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9020,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9034,True,Card Sharing,Card CARD-8044 swiped at Esso Wembley Stadium Way only 12 minutes after swipe at previous station (impossible travel velocity >140 km/h).
+TXN-9006,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9023,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9036,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9030,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-9033,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9016,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8999,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9017,True,Tank-Level Discrepancy,"Invoice billed for 406.07L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-9003,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8996,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9037,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-8998,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9014,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9007,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9011,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9019,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9031,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9027,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9004,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9008,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9029,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9039,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9028,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9022,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9005,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9024,True,Tank-Level Discrepancy,"Invoice billed for 390.89L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-9032,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9012,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9018,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9000,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9021,True,Tank-Level Discrepancy,"Invoice billed for 143.22L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-9015,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9002,True,Over-Capacity Fill,Recorded purchase of 185.93L exceeds vehicle nominal tank capacity of 150.0L by >20%.
+TXN-8995,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9038,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9010,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9035,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9026,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9043,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9069,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9051,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9063,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9055,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9053,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9060,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9046,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9075,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9059,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9057,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9062,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9054,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9065,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9056,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9040,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9072,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9058,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9042,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9047,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9076,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9067,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9050,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9048,True,Tank-Level Discrepancy,"Invoice billed for 124.43L, but vehicle fuel probe recorded zero or nominal <5L increase."
+TXN-9066,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9061,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9041,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9045,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9044,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9068,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9071,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9074,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9064,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9073,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9070,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9049,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9052,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9120,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9083,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9103,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9082,True,Over-Capacity Fill,Recorded purchase of 249.84L exceeds vehicle nominal tank capacity of 200.0L by >20%.
+TXN-9089,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9094,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9078,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9095,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9097,True,Fuel-Type Mismatch,"Fuel card billed for Diesel, but vehicle specification strictly mandates Petrol."
+TXN-9080,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9100,True,Fuel-Type Mismatch,"Fuel card billed for Petrol, but vehicle specification strictly mandates Diesel."
+TXN-9081,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9110,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9114,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9112,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9087,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9099,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9115,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP South Mimms M25 J23 at purchase time.
+TXN-9090,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9086,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9091,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9098,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9113,True,Over-Capacity Fill,Recorded purchase of 90.79L exceeds vehicle nominal tank capacity of 65.0L by >20%.
+TXN-9079,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9101,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9092,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9102,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9118,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9107,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9119,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9108,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9077,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9116,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9088,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9104,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9109,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9096,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9084,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9093,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9106,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9085,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9105,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9117,True,Over-Capacity Fill,Recorded purchase of 115.36L exceeds vehicle nominal tank capacity of 80.0L by >20%.
+TXN-9111,True,Fuel-Type Mismatch,"Fuel card billed for Diesel, but vehicle specification strictly mandates Petrol."
+TXN-9141,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9151,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9157,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9131,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9155,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9126,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9123,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9139,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9143,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9130,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9137,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9152,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9150,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9128,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9129,True,Fuel-Type Mismatch,"Fuel card billed for Diesel, but vehicle specification strictly mandates HVO."
+TXN-9142,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9153,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9138,True,Fuel-Type Mismatch,"Fuel card billed for Diesel, but vehicle specification strictly mandates Petrol."
+TXN-9156,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9125,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9144,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9135,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9147,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9146,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9136,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9158,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9148,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9122,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9134,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9154,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9149,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9124,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9121,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9159,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9127,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9140,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9133,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9171,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9182,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9167,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9178,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9172,True,Fuel-Type Mismatch,"Fuel card billed for Diesel, but vehicle specification strictly mandates HVO."
+TXN-9162,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9198,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9179,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9184,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9192,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9193,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9180,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9181,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9196,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9197,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9200,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9177,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9160,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9185,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9191,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9183,True,Ghost Refuelling,Vehicle telemetry is geographically remote (>15 km) from BP Rotherhithe Tunnel Approach at purchase time.
+TXN-9188,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9163,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9186,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9161,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9195,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9168,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9165,True,Card Sharing,Card CARD-8015 assigned to vehicle VH-115 (EA23 TJB) presented on vehicle VH-129.
+TXN-9166,True,Card Sharing,Card CARD-8018 assigned to vehicle VH-118 (RM21 EJL) presented on vehicle VH-132.
+TXN-9199,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9173,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9175,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9170,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9187,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9164,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9194,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9174,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9189,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9169,False,Clean,Routine scheduled depot/en-route refuelling with consistent telemetry.
+TXN-9190,True,Card Sharing,Card CARD-8055 assigned to vehicle VH-155 (EA22 KKK) presented on vehicle VH-109.
