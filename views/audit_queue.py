@@ -104,7 +104,7 @@ def render_audit_queue(audit_df: pd.DataFrame) -> None:
             {
                 "Amount (£)": "£{:.2f}",
                 "Volume (L)": "{:.1f}L",
-                "Risk Score": "{:d}",
+                "Risk Score": "{:.0f}",
                 "Questionable Exposure (£)": "£{:.2f}",
             }
         ),

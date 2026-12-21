@@ -108,7 +108,7 @@ def render_overview(audit_df: pd.DataFrame, vehicles_df: pd.DataFrame) -> None:
 
     with preview_col:
         st.markdown("#### Top Priority Exceptions Requiring Investigation")
-        high_risk_preview = audit_df[audit_df["requires_investigation"]].sort_values("risk_score", reverse=True).head(5)
+        high_risk_preview = audit_df[audit_df["requires_investigation"]].sort_values("risk_score", ascending=False).head(5)
 
         display_df = high_risk_preview[
             ["transaction_id", "vehicle_id", "station_name", "litres", "total_amount", "risk_score", "primary_anomaly"]
@@ -116,7 +116,7 @@ def render_overview(audit_df: pd.DataFrame, vehicles_df: pd.DataFrame) -> None:
         display_df.columns = ["Txn ID", "Vehicle", "Station", "Litres", "Spend (£)", "Risk Score", "Primary Signal"]
 
         st.dataframe(
-            display_df.style.format({"Spend (£)": "£{:.2f}", "Litres": "{:.1f}L", "Risk Score": "{:d}"}),
+            display_df.style.format({"Spend (£)": "£{:.2f}", "Litres": "{:.1f}L", "Risk Score": "{:.0f}"}),
             use_container_width=True,
             hide_index=True,
         )
